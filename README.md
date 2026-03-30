@@ -48,27 +48,9 @@ Spam-Detection-Project/
 ---
 
 ## ⚙️ How to Run the Project
-
-### 1️⃣ Clone the repository
-
-git clone https://github.com/your-username/spam-detection-project.git
-
-### 2️⃣ Navigate to project folder
-
-cd Spam-Detection-Project/web_app
-
-### 3️⃣ Install dependencies
-
-pip install -r requirements.txt
-
-### 4️⃣ Run server
-
+```bash
+cd web_app
 python manage.py runserver
-
-### 5️⃣ Open in browser
-
-http://127.0.0.1:8000/
-
 ---
 
 ## 📊 How It Works
